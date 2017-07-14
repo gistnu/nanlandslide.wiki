@@ -12,7 +12,7 @@
 * [X] วิเคราะห์ลักษณะภูมิประเทศ(Landform) โดยใช้โมดูล r.geomorphon (https://grass.osgeo.org/grass72/manuals/addons/r.geomorphon.html)
 * [X] สกัดเอาหมู่บ้านที่ตกอยู่ในพื้ื้นที่ลาดชันเชิงเขา (Slope) โดยใช้วิธีการ ([Link](https://github.com/chingchai/landslides/blob/master/scripts/grass_strart.sh#L145))
 * [X] เพิ่ม service ข้อมูลเรดาร์ตรวจอากาศรัศมี 240 กิโลเมตร จ.พิษณุโลก และจ.น่าน แบบอัตโนมัติ เพื่อเป็นข้อมูลประกอบ [Link](https://github.com/chingchai/landslides/blob/master/map/ng-controller.js#L5))
-* [X] นำระบบที่อยู่ในระหว่างการพัฒนา (alpha stage) ขึ้นสู่เครื่องแม่ข่ายเพื่อทดสอบใช้งานกลุ่มผู้ใช้ภายใน [Download](https://github.com/chingchai/landslides/releases/tag/v1.0) ซึ่งผู้ใช้งานสามารถเข้าทดสอบได้ที่ [Link](http://www3.cgistln.nu.ac.th/landslides/map/#!/)
+* [X] นำระบบที่อยู่ในระหว่างการพัฒนา (alpha stage) ขึ้นสู่เครื่องแม่ข่ายเพื่อทดสอบใช้งานกลุ่มผู้ใช้ภายใน [Download](https://github.com/chingchai/landslides/releases/tag/v1.0) ซึ่งผู้ใช้งานสามารถเข้าทดสอบได้ที่ [Link](http://www3.cgistln.nu.ac.th/nanlandslide/map/#!/)
 
 ### Week 3: 17/07/2017 - 23/07/2017
 * [ ] วิเคราะห์ลุ่มน้ำย่อย (sub-watershed) โดยมีเงื่อนไขว่าลุ่มย่อยน้ำจะต้องอยู่ในลุ่มน้ำสาขาของตนเองและขอบจะต้องไม่เกินลุ่มน้ำสาขา
